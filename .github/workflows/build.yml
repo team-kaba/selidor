@@ -15,7 +15,7 @@ jobs:
     # https://github.com/actions/virtual-environments/blob/main/images/linux/Ubuntu2004-README.md
     runs-on: ubuntu-20.04
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v7
       - name: Install xmlstarlet
         run: sudo apt install -y xmlstarlet
       - name: Set up Apache Maven Central
