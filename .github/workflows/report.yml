@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-20.04
     steps:
       - name: Jest results
-        uses: dorny/test-reporter@v1
+        uses: dorny/test-reporter@v3
         with:
           name: JUnit results (${{ github.event.workflow.name }})
           token: ${{ secrets.GITHUB_TOKEN }}
