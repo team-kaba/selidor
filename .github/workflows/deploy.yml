@@ -9,7 +9,7 @@ jobs:
   build-test-deploy:
     name: Build, Test and Deploy
     # https://github.com/actions/virtual-environments/blob/main/images/linux/Ubuntu2004-README.md
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v2
       - name: Install xmlstarlet
